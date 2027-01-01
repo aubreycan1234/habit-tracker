@@ -1,0 +1,619 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F5F2;
+    color: #514448;
+}
+
+header {
+    background-color: #D9A6AE;
+    color: white;
+    padding: 25px 40px;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+main > p {
+    margin-bottom: 30px;
+    color: #85777A;
+}
+
+section {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(81, 68, 72, 0.08);
+}
+
+section h3 {
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #D9A6AE;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+button:hover {
+    background-color: #C58D98;
+}
+
+.calendar-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.calendar-navigation h3 {
+    margin: 0;
+}
+
+.calendar-navigation a button {
+    margin: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th {
+    background-color: #D9A6AE;
+    color: white;
+    padding: 12px 5px;
+}
+
+td {
+    border: 1px solid #E8DDE0;
+    height: 110px;
+    padding: 8px;
+    vertical-align: top;
+    background-color: #FFFFFF;
+}
+
+td strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+td p {
+    font-size: 12px;
+    color: #8B5965;
+    margin-bottom: 5px;
+}
+
+.calendar-navigation a {
+    text-decoration: none;
+}
+
+.streak-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.streak-card {
+    background-color: white;
+    border: 1px solid #E8DDE0;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.streak-card h3 {
+    margin-top: 0;
+    color: #8B5965;
+}
+
+.streak-stats {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.streak-number {
+    font-size: 30px;
+    font-weight: bold;
+    color: #C58D98;
+}
+
+.streak-stats p {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.progress-card {
+    background-color: white;
+    border: 1px solid #E8DDE0;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0 30px;
+    text-align: center;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 18px;
+    background-color: #F0E5E7;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #D9A6AE;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.streak-container {
+    margin-bottom: 20px;
+}
+
+/* Website Header */
+.site-header {
+    background-color: #FFFFFF;
+    padding: 25px 40px 0;
+    border-bottom: 1px solid #E8DDE0;
+    margin-bottom: 35px;
+}
+
+.header-content {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.header-content h1 {
+    color: #8B5965;
+    font-size: 32px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.header-content p {
+    color: #8B777D;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* Navigation */
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #725D63;
+    padding: 12px 22px;
+    border-radius: 8px 8px 0 0;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.main-nav a:hover {
+    background-color: #F8F0F2;
+    color: #8B5965;
+}
+
+.main-nav a.active {
+    background-color: #D9A6AE;
+    color: white;
+}
+
+
+/* My Habits Page */
+
+.habits-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.page-heading h2 {
+    color: #8B5965;
+    margin-bottom: 5px;
+}
+
+.page-heading p,
+.section-description {
+    color: #8B777D;
+}
+
+/* Add Habit Form */
+
+.add-habit-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #E8DDE0;
+    margin-bottom: 40px;
+}
+
+.add-habit-section h3,
+.your-habits-section h3 {
+    color: #8B5965;
+    margin-top: 0;
+}
+
+.habit-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #514448;
+}
+
+.form-group input[type="text"],
+.form-group select {
+    padding: 11px;
+    border: 1px solid #E8DDE0;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #FFFCFC;
+}
+
+.weekday-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.weekday-option {
+    background: #F8F0F2;
+    padding: 9px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.add-habit-button {
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+/* Habit Cards */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.habit-count {
+    color: #8B777D;
+    font-size: 14px;
+}
+
+.habit-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.habit-card {
+    background: white;
+    padding: 22px;
+    border: 1px solid #E8DDE0;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.habit-card-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.habit-card h4 {
+    color: #8B5965;
+    font-size: 18px;
+    margin: 0 0 7px;
+}
+
+.habit-card p {
+    color: #8B777D;
+    font-size: 14px;
+}
+
+.frequency-tag {
+    background: #F8F0F2;
+    color: #8B5965;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.scheduled-label {
+    margin-top: 15px;
+}
+
+.habit-completion {
+    margin-top: 20px;
+}
+
+.habit-completion form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.habit-completion input[type="date"] {
+    padding: 9px;
+    border: 1px solid #E8DDE0;
+    border-radius: 7px;
+}
+
+.completed-message {
+    background: #F1F7F1;
+    color: #527653 !important;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.habit-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #F0E5E7;
+}
+
+.habit-actions form,
+.habit-actions a {
+    flex: 1;
+}
+
+.edit-button,
+.delete-button {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    text-align: center;
+    padding: 9px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.edit-button {
+    background: #F8F0F2;
+    color: #8B5965;
+    text-decoration: none;
+}
+
+.delete-button {
+    background: #F5E8E8;
+    color: #A34F58;
+    border: none;
+    cursor: pointer;
+}
+
+.empty-habits {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    color: #8B777D;
+}
+
+/* Smaller Screens */
+
+@media (max-width: 600px) {
+    .habit-form {
+        grid-template-columns: 1fr;
+    }
+
+    .habit-card-header {
+        flex-direction: column;
+    }
+}
+
+.habit-actions {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.habit-actions a,
+.habit-actions form {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+.habit-actions .edit-button,
+.habit-actions .delete-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 40px;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+
+/* Calendar Page */
+
+.calendar-page {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.calendar-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #E8DDE0;
+}
+
+.calendar-heading h3 {
+    color: #8B5965;
+    margin-bottom: 6px;
+}
+
+.calendar-heading p {
+    color: #8B777D;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.calendar-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.calendar-navigation h3 {
+    color: #8B5965;
+    margin: 0;
+}
+
+.calendar-navigation a {
+    background: #F8F0F2;
+    color: #8B5965;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.calendar-navigation a:hover {
+    background: #D9A6AE;
+    color: white;
+}
+
+.calendar-table-wrapper {
+    overflow-x: auto;
+}
+
+.habit-calendar {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 4px;
+    table-layout: fixed;
+}
+
+.habit-calendar th {
+    background: #D9A6AE;
+    color: white;
+    padding: 12px 5px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.habit-calendar td {
+    height: 115px;
+    background: #FFFCFC;
+    border: 1px solid #E8DDE0;
+    border-radius: 7px;
+    padding: 9px;
+    vertical-align: top;
+}
+
+.habit-calendar td strong {
+    display: block;
+    color: #8B5965;
+    margin-bottom: 8px;
+}
+
+.calendar-completion {
+    background: #F8F0F2;
+    color: #8B5965;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 11px;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .calendar-section {
+        padding: 12px;
+    }
+
+    .habit-calendar th {
+        font-size: 10px;
+    }
+
+    .habit-calendar td {
+        height: 85px;
+        padding: 5px;
+    }
+
+    .calendar-navigation h3 {
+        font-size: 16px;
+    }
+}
+
+/* Disabled Scheduled Days */
+
+.scheduled-disabled {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.scheduled-disabled .weekday-option {
+    background: #EAEAEA;
+    color: #999;
+}
